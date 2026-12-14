@@ -29,11 +29,8 @@ The project is developed using the following technologies and libraries:
 - **Backend & Database Services:** Firebase
 - **Routing:** React Router DOM
 - **Icons:** Lucide React, React Icons
-## Pages
-<img width="1697" height="852" alt="image" src="https://github.com/user-attachments/assets/6081850a-56c3-4912-8e00-2215b99c9795" />
-<img width="1697" height="852" alt="image" src="https://github.com/user-attachments/assets/3c6e626d-da7c-43a5-bc83-725b0f3878f2" />
-<img width="1697" height="852" alt="image" src="https://github.com/user-attachments/assets/2f17a1ec-53d4-456e-bd1c-b9c8d3021138" />
 
+https://github.com/user-attachments/assets/a8394c41-3892-43ea-996c-c17f35e60de8
 
 ## 🌐 Live Demo
 https://linkbudget.web.app/
